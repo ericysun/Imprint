@@ -47,11 +47,8 @@ Type normally for five minutes. I did mine in the notes app, typing in a file, a
 - `data/baseline.json` — stores the fitted parameters for the detector to use later
 
 ## Files
-
-| File | What it does |
-|---|---|
-| `logic.py` does the Gumbel fit and the decision rule
-| `training.py` Records a session and fits the baseline.
-| `main.py` Watches for Return, scores the message, injects the badge.
-| `macos.py` Event tap, Accessibility reads, keystroke injection, the per-app table.
-| `probe.py` Diagnostic: shows what Accessibility exposes in the focused field. Useful for adding an app for the future and was good for my debuggin
+- `logic.py` does the Gumbel fit and the decision rule
+- `training.py` Records a session and fits the baseline.
+- `main.py` Watches for Return, scores the message, injects the badge.
+- `macos.py` Event tap, Accessibility reads, keystroke injection, the per-app table.
+- `probe.py` Diagnostic: shows what Accessibility exposes in the focused field. Useful for adding an app for the future and was good for my debugging
