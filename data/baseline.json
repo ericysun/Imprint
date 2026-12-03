@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-11-30T22:33:36+00:00",
+  "ceiling_chars_per_sec": 18.0,
+  "ceiling_wpm": 216.0,
+  "ceiling_basis": "observed max x 1.2",
+  "window_seconds": 1.0,
+  "step_seconds": 0.1,
+  "tail": {
+    "empirical": {
+      "p50": 6.0,
+      "p95": 10.0,
+      "p99": 12.0,
+      "p999": 13.034000000000106,
+      "max": 15.0
+    },
+    "gpd": {
+      "threshold": 10.0,
+      "shape": -0.32517534372261814,
+      "scale": 1.7670508232440567,
+      "n_exceedances": 128,
+      "p999": 13.83641271018366
+    },
+    "gumbel": {
+      "block_seconds": 10.0,
+      "n_blocks": 28,
+      "loc": 9.82556208396914,
+      "scale": 1.5414542022134026,
+      "block_p99": 16.916481440392634
+    }
+  },
+  "session": {
+    "duration_seconds": 297.679272042,
+    "n_keystrokes": 1710,
+    "n_characters": 1606,
+    "n_deletes": 57,
+    "n_windows": 2967,
+    "deletion_rate": 0.03549190535491906,
+    "mean_chars_per_sec": 5.395068286022304
+  }
+}
