@@ -12,7 +12,7 @@ It works on macOS with Messages and Gmail in Chrome.
 
 ## Watch the Demo
 [Demo on Youtube]( https://www.youtube.com/watch?v=AMjJBBaWIqQ)
-Linked Report, todo still.
+[Linked Report](https://drive.google.com/file/d/1lDRynXKksMcFssuMxHYzYpOuXXPmgTbW/view?usp=sharing)
 
 ## Setup
 
